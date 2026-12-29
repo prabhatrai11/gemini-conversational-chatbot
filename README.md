@@ -100,3 +100,7 @@ Open **http://127.0.0.1:8000** in your browser. Interactive OpenAPI docs are ava
 - Keep `.env`, `data/`, and `*.db` out of version control (already listed in `.gitignore`).
 - The server never returns or logs your Gemini API key.
 - Uploaded files are saved under random UUID filenames, checked against strict path traversal rules, and served with `X-Content-Type-Options: nosniff`.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
